@@ -1,1 +1,1 @@
-[[PIC/CODING.PNG]]
+![CODING CONVENTIONS](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/Coding.jpeg)[[PIC/CODING.PNG]]
