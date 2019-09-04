@@ -1,1 +1,0 @@
-[[images/Capture.PNG]]
