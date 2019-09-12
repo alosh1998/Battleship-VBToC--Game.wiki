@@ -30,7 +30,7 @@ The game starts with a splash sound and shows the start screen which has a few o
 
 *_Start/Main Screen_*
 
-![start](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/start.PNG)
+![start](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/start.png)
 
 Notice that the start screen also has the icon of "i" there, it holds the credit information of the game contributors. when clicked a popup appears like the one shown below.
 
