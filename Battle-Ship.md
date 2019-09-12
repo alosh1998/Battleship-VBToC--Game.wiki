@@ -36,45 +36,45 @@ Notice that the start screen also has the icon of "i" there, it holds the credit
 
 *_Credits_*
 
-![credits](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/credits.PNG)
+![credits](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/credits.png)
 
 Once clicked on it the Stage selection appears which ask the player to select the difficulty level of the game while also showing the different icon such as "?" which refers to the help section (image displayed below), "X" to go back to the main screen/ start screen and the audio on/off.
 
 *_Stage Selection_* 
 
-![stage](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/stage.PNG) 
+![stage](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/stage.png)
 
 *_Help_* 
 
-![help](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/help.PNG) 
+![help](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/help.png)
 
 Once the player selects the difficulty level he is shown a strategy panel where he can arrange the position of his warships or use the random option on the right panel or delete the positions he has chosen and once he has arranged it the play Icon appears to prompt the user to start the game.
 
 *_Strategy Panel_* 
 
-![strategy panel](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/strategy panel.PNG) 
+![strategy panel](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/strategy%20panel.png)
 
 Now, this is the main board screen that the player is presented with once the game starts. Here the Player hover's the mouse over each box where each box represents a coordinate and those coordinate are used to hit the enemy fleet as shown in the image below. 
 
 *_Game Board_* 
 
-![board](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/board.PNG) 
+![board](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/board.png) 
 
 *_Logical game board_* 
 
-![board1](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/board1.PNG) 
+![board1](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/board1.png)
 
 Based on the coordinate selection the missile is launched from the battleship aiming at the enemy fleet where the screen changes to an more graphical output of the launch and attack sequence, as shown below.
 
 *_Attack/missile launch_* 
 
-![move output](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/move output.PNG) 
+![move output](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/move%20output.png)
 
 A summarization of the entire Game Flow can be seen in the below flow chart.
 
 *_Game Flow_* 
 
-![flow](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/flow.PNG) 
+![flow](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/flow.png)
 
 # User Interface
 ## Ship size (6 ships in total)
@@ -115,23 +115,23 @@ The players sit down facing each other and secretly placing their ships in the b
 Pictures and Screenshots
 
 Main menu
-https://github.com/alosh1998/QuickSnap/wiki/pic/start.png
+![start](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/start.png)
 
 Game Mode 
-https://github.com/alosh1998/QuickSnap/wiki/pic/stage.png
+![stage](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/stage.png)
 
 Ships 
 
 
-![ship1](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/ship1.PNG)  ![ship2](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/ship2.PNG)  ![ship3](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/ship3.PNG)  ![ship4](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/ship4.PNG)  ![ship5](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/ship5.PNG)  ![ship6](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/ship6.PNG)
+![ship1](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/ship1.png) ![ship2](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/ship2.png)   ![ship3](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/ship3.png) ![ship4](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/ship4.png)  ![ship5](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/ship5.png)  ![ship6](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/ship6.png)
 
 
 Board
-https://github.com/alosh1998/QuickSnap/wiki/pic/board.png
+![board](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/board.png)
 
 End Screen 
 
-![win](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/win.PNG)
+![win](https://github.com/alosh1998/Battleship-VBToC--Game/blob/master/pic/win.png)
 
 Sounds  
 Background Music
